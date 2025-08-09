@@ -1,0 +1,677 @@
+[
+    {
+        "id": 391127,
+        "name": "C-MA9",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa A9",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391133,
+        "name": "C-MA12",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa A12",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391138,
+        "name": "C-MB9",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa B9",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391145,
+        "name": "C-MB12",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa B12",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391151,
+        "name": "C-MC9",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa C9",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391159,
+        "name": "C-MC12",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa C12",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391161,
+        "name": "C-MC16",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa C16",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391166,
+        "name": "C-MD9",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa D9",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391168,
+        "name": "C-MD13",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D13",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391169,
+        "name": "C-MD15",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D15",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391175,
+        "name": "C-MD12",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa D12",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391176,
+        "name": "C-MD14",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D14",
+        "quantity_seats_on_table": 4
+    },
+    {
+        "id": 391177,
+        "name": "C-MD16",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D16",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391178,
+        "name": "C-MD18",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D18",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391180,
+        "name": "C-ME3",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E3",
+        "quantity_seats_on_table": 8
+    },
+    {
+        "id": 391182,
+        "name": "C-ME7",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E7",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391183,
+        "name": "C-ME9",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa E9",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391184,
+        "name": "C-ME11",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E11",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391185,
+        "name": "C-ME13",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E13",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391186,
+        "name": "C-ME15",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E15",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391187,
+        "name": "C-ME17",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E17",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391188,
+        "name": "C-ME2",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa E2",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391189,
+        "name": "C-ME4",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa E4",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391190,
+        "name": "C-ME6",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa E6",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391191,
+        "name": "C-ME8",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa E8",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391192,
+        "name": "C-ME10",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa E10",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391193,
+        "name": "C-ME12",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 2,
+        "comercial_name": "Mesa E12",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391194,
+        "name": "C-ME14",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E14",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391195,
+        "name": "C-ME16",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E16",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391196,
+        "name": "C-ME18",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E18",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391197,
+        "name": "C-ME20",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E20",
+        "quantity_seats_on_table": 12
+    },
+    {
+        "id": 391413,
+        "name": "C-MA1",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa A1",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391414,
+        "name": "C-MA3",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa A3",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391415,
+        "name": "C-MA5",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa A5",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391416,
+        "name": "C-MA7",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa A7",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391417,
+        "name": "C-MA2",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa A2",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391418,
+        "name": "C-MA4",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa A4",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391419,
+        "name": "C-MA6",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa A6",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391420,
+        "name": "C-MA8",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa A8",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391421,
+        "name": "C-MA10",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa A10",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391422,
+        "name": "C-MB1",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa B1",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391423,
+        "name": "C-MB3",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa B3",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391424,
+        "name": "C-MB5",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa B5",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391425,
+        "name": "C-MB7",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa B7",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391426,
+        "name": "C-MB11",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa B11",
+        "quantity_seats_on_table": 1
+    },
+    {
+        "id": 391427,
+        "name": "C-MB2",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa B2",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391428,
+        "name": "C-MB4",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa B4",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391429,
+        "name": "C-MB6",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa B6",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391430,
+        "name": "C-MB8",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa B8",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391431,
+        "name": "C-MB10",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa B10",
+        "quantity_seats_on_table": 1
+    },
+    {
+        "id": 391432,
+        "name": "C-MB14",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa B14",
+        "quantity_seats_on_table": 2
+    },
+    {
+        "id": 391433,
+        "name": "C-MC1",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa C1",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391434,
+        "name": "C-MC3",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa C3",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391435,
+        "name": "C-MC5",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa C5",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391436,
+        "name": "C-MC7",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa C7",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391437,
+        "name": "C-MC11",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa C11",
+        "quantity_seats_on_table": 3
+    },
+    {
+        "id": 391438,
+        "name": "C-MC13",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa C13",
+        "quantity_seats_on_table": 10
+    },
+    {
+        "id": 391439,
+        "name": "C-MC2",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa C2",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391440,
+        "name": "C-MC4",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa C4",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391441,
+        "name": "C-MC6",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa C6",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391442,
+        "name": "C-MC8",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa C8",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391443,
+        "name": "C-MC10",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa C10",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391444,
+        "name": "C-MC14",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa C14",
+        "quantity_seats_on_table": 10
+    },
+    {
+        "id": 391445,
+        "name": "C-MD1",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D1",
+        "quantity_seats_on_table": 1
+    },
+    {
+        "id": 391446,
+        "name": "C-MD3",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa D3",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391447,
+        "name": "C-MD5",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D5",
+        "quantity_seats_on_table": 5
+    },
+    {
+        "id": 391448,
+        "name": "C-MD7",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D7",
+        "quantity_seats_on_table": 9
+    },
+    {
+        "id": 391449,
+        "name": "C-MD11",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D11",
+        "quantity_seats_on_table": 10
+    },
+    {
+        "id": 391450,
+        "name": "C-MD2",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D2",
+        "quantity_seats_on_table": 1
+    },
+    {
+        "id": 391451,
+        "name": "C-MD4",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D4",
+        "quantity_seats_on_table": 1
+    },
+    {
+        "id": 391452,
+        "name": "C-MD6",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 1,
+        "comercial_name": "Mesa D6",
+        "quantity_seats_on_table": 0
+    },
+    {
+        "id": 391453,
+        "name": "C-MD8",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D8",
+        "quantity_seats_on_table": 8
+    },
+    {
+        "id": 391454,
+        "name": "C-MD10",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa D10",
+        "quantity_seats_on_table": 11
+    },
+    {
+        "id": 391455,
+        "name": "C-ME1",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E1",
+        "quantity_seats_on_table": 1
+    },
+    {
+        "id": 391456,
+        "name": "C-ME5",
+        "position": 1,
+        "sector_id": 13806,
+        "status": 0,
+        "comercial_name": "Mesa E5",
+        "quantity_seats_on_table": 10
+    }
+]
